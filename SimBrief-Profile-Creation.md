@@ -175,8 +175,8 @@ Once the SimBrief profile is created, update phpVMS aircraft configuration:
 
 Before activating a custom SimBrief profile, verify:
 
-- [ ] MTOW ≥ OEW + Max Payload + Min Fuel Reserve
-- [ ] MZFW = OEW + Max Payload (approximately)
+- [ ] MZFW does not exceed MTOW
+- [ ] Max Payload = MZFW − OEW − (pax × 175 lbs)
 - [ ] OEW/MTOW ratio is reasonable:
   - Passenger: 40-50%
   - Freighter: 45-55%

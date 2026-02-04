@@ -57,7 +57,7 @@ pip install -r requirements.txt
 | `generate-nontour-flights.yml` | Changes to `airports.txt` |
 | `generate-tour-flights.yml.yml` | Changes to tour `legs.txt` / `config.csv` |
 | `generate-legacy-routes.yml` | Changes to `_LEGACY/**/routes.csv` or `aircraft_config.json` |
-| `add-aircraft-from-issue.yml` | Issue labeled `aircraft` |
+| `add-aircraft-from-issue.yml` | Issue labeled `aircraft-ready` |
 | `manual-generate-and-pr.yml` | Manual trigger (all / non_tours / tours / legacy_routes) |
 
 ---
